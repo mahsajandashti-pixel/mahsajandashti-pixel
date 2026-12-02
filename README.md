@@ -46,7 +46,7 @@ Current projects:
 - Projectile Motion Without Air Resistance
 - Projectile Motion With Air Resistance
 
-[Explore My Computational Physics Projects](https://github.com/mahsajandashti-pixel/my-physics-code)
+[Explore My Computational Physics Projects](https://github.com/mahsajandashti-pixel/computational-physics)
 
 ## Currently Learning
 
